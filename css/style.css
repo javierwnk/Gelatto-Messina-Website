@@ -1,0 +1,622 @@
+/* Reset and defaults */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Titan One", sans-serif;
+}
+
+h1 {
+    display: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.wrapper {
+    width: 100vw;
+    height: 100vh;
+}
+
+.primary {
+    background-color: #FF90BC !important; 
+    color: #F9F9E0 !important;  
+}
+
+/* Header */
+header {
+    width: 100vw;
+    height: 10vh;
+    background-color: #FFC0D9;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 5vw;
+}
+
+nav {
+    width: 30vw;
+}
+
+nav ul {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+nav ul li a {
+    color: #fff;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: #d41442;
+    cursor: pointer;
+}
+
+.cta-btn {
+    color: #d41442;
+    font-weight: 600;
+    background-color: #fff;
+    display: inline-block;
+    padding: 1vh 2vw;
+    border-radius: 24px;
+}
+
+/* Footer */
+footer {
+    width: 100vw;
+    height: 30vh;
+    background-color: #FFC0D9;
+}
+
+footer .content {
+    width: 100vw;
+    height: 20vh;
+    
+    display: flex;
+    justify-content: space-evenly;
+    
+    padding: 2vw;
+
+    border-bottom: 1px solid #f866d4;
+}
+
+.footer-phrase {
+    width: 35vw;
+    font-size: 1.75rem;
+    text-align: center;
+}
+
+.footer-phrase .highlight {
+    color: #fff;
+}
+
+.footer-nav p {
+    text-align: center;
+}
+
+.footer-nav ul {
+    width: 25vw;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 1vh;
+}
+
+.footer-nav ul li a {
+    color: #000;
+}
+
+.footer-nav ul li a:hover {
+    color: #d41442;
+}
+
+.copyright {
+    height: 10vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Home */
+
+/* --- Hero --- */
+.hero {
+    width: 100vw;
+    height: 90vh;
+    background-color: #FFC0D9;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.cta {
+    width: 30vw;
+}
+
+.cta h2 {
+    font-size: 4.5rem;
+    color: #fff;
+    text-shadow: 2px 2px 2px #828282;
+}
+
+.highlight {
+    font-family: "Titan One", sans-serif;
+    color: #FF90BC;
+}
+
+.cta p {
+    margin: 2vw 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.visuals .circle {
+    width: 50vw;
+    height: 90vh;
+    background-color: #FF90BC;
+    border-radius: 100%;
+    overflow-y: hidden;
+
+}
+
+.circle img {
+    height: 90vh;
+    display: flex;
+    margin: 0 auto;
+}
+
+/* --- Products --- */
+
+.product-section {
+    width: 100vw;
+    height: 100vh;
+
+    background-image: url('../images/icecream-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.title h2{
+    font-size: 3rem;
+    color: #FF90BC;
+}
+
+.product-cta {
+    width: 60vw;
+    height: 70vh;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+
+.product-card {
+    width: 19vw;
+    border-radius: 24px;
+    padding: 3vh;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.product-card h3 {
+    font-size: 2rem;
+}
+
+.product-card p {
+    text-align: center;
+}
+
+.product-card .arrow {
+    background-color: #fff;
+    border-radius: 100%;
+    width: 3vw;
+    height: 3vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-card a:hover {
+    background-color: #ff90bc;
+}
+
+.product-card svg{
+    width: 24px;
+}
+
+.ice-creams {
+    background-color: #FFC0D9;
+}
+
+.toppings {
+    background-color: #F9F9E0;
+}
+
+.specials {
+    background-color: #8ACDD7;
+}
+
+.special-flavours ul li {
+    display: block;
+    background-color: #fff;
+    padding: 1vh 2vw;
+    margin-top: 1.5vh;
+}
+
+.special-flavours ul li:hover {
+    background-color: #ff90bc;
+}
+
+.special-flavours ul li a {
+    color: #d41442;
+}
+
+.special-flavours ul li a:hover {
+    color: #fff;    
+}
+
+/* Common Sections - Pages */
+.page-title {
+    width: 100vw;
+    height: 20vh;
+    background-color: #FFC0D9;
+    padding: 5vh 10vw;
+}
+
+.page-title h2 {
+    font-size: 3rem;
+    color: #fff;
+}
+
+.page-content {
+    min-height: 50vh;
+}
+
+/* Contact Page */
+
+.contact {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    padding: 5vh 10vw;
+}
+
+.contact-form {
+    display: flex;
+    flex-flow: column wrap;
+    width: 40vw;
+    padding: 5vh;
+    border: 5px solid #ff90bc;
+    border-radius: 24px;
+}
+
+.form-title {
+    font-size: 2rem;
+    color: #FFC0D9;
+}
+
+.form-title .highlight {
+    color: #FF90BC;
+}
+
+.contact-form form {
+    display: flex;
+    flex-flow: column wrap;
+    margin-top: 2vh;
+}
+
+form label {
+    color: #828282;
+}
+
+input, textarea {
+    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+    margin: 1vh 0;
+    padding: 1vh;
+}
+
+input[type="submit"] {
+    background-color: #ff90bc;
+    font-weight: 700;
+}
+
+.other-contact {
+    width: 20vw;
+    padding-top: 5vh;
+    display: flex;
+    flex-flow: column wrap;
+    row-gap: 5vh;
+}
+
+.info h3 {
+    font-size: 1.5rem;
+    color: #FF90BC;
+    border-bottom: 3px solid #FF90BC;
+}
+
+.contact-info {
+    margin-top: 2vh;
+    font-size: 1.1rem;
+}
+
+.contact-info ul {
+    display: flex;
+    column-gap: 2vh;
+}
+
+.contact-info a {
+    color: #000;
+}
+
+/* About Us */
+
+.about-us {
+    padding: 5vh 10vw;
+}
+
+.about-us h3 {
+    font-size: 1.75rem;
+}
+
+.story, .vision, .mission, .values {
+    border: 5px solid #FF90BC;
+    padding: 2vh 3vw;
+    border-radius: 24px;
+}
+
+.story p, .vision p, .mission p, .values ul {
+    margin-top: 1vh;
+}
+
+.box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 5vh 0;
+    column-gap: 5vh;
+}
+
+.showcase {
+    width: 100vw;
+    height: 50vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.showcase img {
+    height: inherit;
+}
+
+.members {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 5vh;
+}
+
+.person .photo {
+    width: 15vw;
+    height: 15vw;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+.photo img {
+    height: inherit;
+}
+
+.person p {
+    text-align: center;
+}
+
+/* Menu Page */
+.menu-bg {
+    background-color: #F9F9E0;
+}
+
+.menu {
+    width: 80vw;
+    margin: 0 auto;
+    background-color: #F9F9E0;
+    padding-bottom: 5vh;
+}
+
+.subtitle {
+    padding: 5vh 5vw;
+    font-size: 1.75rem;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 1vh;
+    row-gap: 10vh;
+    margin-top: 2vh;
+}
+
+.product {
+    width: inherit;
+}
+
+.flavour {
+    width: 10vh;
+    height: 10vh;
+    margin: 0 auto;
+    border-radius: 60px;
+    border: 1px solid #8ACDD7;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.name {
+    text-align: center;
+    font-weight: 700;
+    margin-top: 1vw;
+}
+
+.description, .price {
+    text-align: center;
+    font-size: 0.75rem;
+}
+
+.price {
+    margin-top: 1vh;
+}
+
+.product a {
+    color: #000;
+}
+
+/* -- Flavour Colours -- */
+#vanilla {
+    background-image: url('../images/flavours/vainilla.jpg');
+}
+#chocochip {
+    background-image: url('../images/flavours/chocolate-chip.jpg');
+}
+#strawberry {
+    background-image: url('../images/flavours/strawberry.jpg');
+}
+#mintchoco {
+    background-image: url('../images/flavours/mint-choco.jpg');
+}
+#coffee {
+    background-image: url('../images/flavours/coffee.jpg');
+}
+#mango {
+    background-image: url('../images/flavours/mango.jpg');
+}
+#blueberry {
+    background-image: url('../images/flavours/blueberry.jpg');
+}
+#caramel {
+    background-image: url('../images/flavours/salted-caramel.jpg');
+}
+#pistachio {
+    background-image: url('../images/flavours/pistachio.jpg');
+}
+#bubblegum {
+    background-image: url('../images/flavours/bubblegum.jpg');
+}
+
+/* -- Specials -- */
+
+
+/* -- Toppings -- */
+
+#sprinkles {
+    background-image: url('../images/toppings/sprinkles.jpg');
+}
+
+#caramel-t {
+    background-image: url('../images/toppings/caramel.jpg');
+}
+
+#hot-fudge {
+    background-image: url('../images/toppings/hot-fudge.jpg');
+}
+
+/* -- Special Flavours Page */
+.special-flavour {
+    width: 100vw;
+    height: 90vh;
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    padding: 0 10vw;
+}
+
+#bubble-blueberry {
+    background-image: url('../images/flavours/bubble-blueberry.jpg');
+}
+
+#sunny-banana {
+    background-image: url('../images/flavours/sunny-banana.jpg');
+}
+
+#pink-strawberry {
+    background-image: url('../images/flavours/pink-strawberry.jpg');
+}
+
+.flavour-info {
+    width: 40vw;
+    background-color: rgba(249, 249, 224, 0.7);
+    padding: 2vh 2vw;
+    border-radius: 24px;
+    float: right;
+
+}
+
+.tags {
+    display: flex;
+    column-gap: 2vh;
+    justify-content: flex-end;
+    margin-top: 2vw;
+
+}
+
+.tags p {
+    padding: 1vh 2vw;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.special {
+    background-color: #F9F9E0;
+    border: 1px solid rgba(0, 0, 0, 0.4);
+}
+
+.limited {
+    background-color: #8ACDD7;
+}
+
+.special-title {
+    font-size: 2rem;
+    text-align: right;
+    margin-top: 2vw;
+}
+
+.special-description, .special-price {
+    text-align: right;
+}
+
+.special-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 2vw;
+}
+
+.special-description {
+    margin-bottom: 2vw;
+
+}
